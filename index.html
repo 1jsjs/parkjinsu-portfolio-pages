@@ -89,10 +89,12 @@
       <div class="works__track" id="worksTrack">
         <div class="works__stage">
           <div class="works__meta mono"><span>2/5</span><span>MAKE/2</span></div>
+          <div class="works__room" id="worksRoom" aria-hidden="true"></div>
           <div class="works__frames" id="worksFrames"></div>
           <div class="works__texts" id="worksTexts"></div>
           <div class="works__counter mono"><span id="worksNow">1</span>/<span id="worksAll">5</span></div>
-          <div class="works__hint mono gray">SCROLL</div>
+          <div class="works__hint mono gray">SCROLL · DRAG</div>
+          <div class="works__pill mono" id="worksPill" aria-hidden="true">VIEW CASE ↗</div>
           <div class="works__bar"><i id="worksBar"></i></div>
         </div>
       </div>
@@ -190,5 +192,6 @@
 <script src="js/data.js"></script>
 <script src="js/common.js"></script>
 <script src="js/main.js"></script>
+<script type="module" src="js/room.js"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@ rsync -a --delete "$SRC/js/" "$DST/js/"
 # 나선 버전 전용 그림과 원본 캡처(original)는 올리지 않는다.
 rsync -a --delete --exclude 'original/' --exclude 'cover/' --exclude 'ico/' --exclude '.DS_Store' "$SRC/img/" "$DST/img/"
 mkdir -p "$DST/vendor"
-for d in fonts gsap-3.12.5 lenis-1.1.14 matter-0.19.0; do
+for d in fonts gsap-3.12.5 lenis-1.1.14 matter-0.19.0 three-0.160.0; do
   rsync -a --delete --exclude '.DS_Store' "$SRC/vendor/$d/" "$DST/vendor/$d/"
 done
 cp "$SRC/index.html" "$SRC/case.html" "$DST/"

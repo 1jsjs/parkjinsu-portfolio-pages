@@ -45,7 +45,9 @@
   const heroImg = $('#heroImg'), heroLink = $('.hero__recent');
   if (heroImg && heroLink) { heroImg.style.cursor = 'pointer'; heroImg.addEventListener('click', () => heroLink.click()); }
   $('#worksAll').textContent = D.cases.length;
-  $('#worksTrack').style.height = `${(D.cases.length + 0.6) * 100}vh`;
+  // 앞의 0.6화면은 방이 일어서는 도입, 그 뒤로 작업마다 한 화면씩 쓴다
+  const WORK_INTRO = 0.6;
+  $('#worksTrack').style.height = `${(D.cases.length + 1 + WORK_INTRO) * 100}vh`;
 
   // 활동 분류 칸
   const cols = $('#activityCols');
@@ -196,11 +198,13 @@
       el.classList.toggle('is-past', k < i);
     });
     $('#worksNow').textContent = i + 1;
+    window.PFX.work = i;
+    document.dispatchEvent(new CustomEvent('pf:work', { detail: i }));
   }
   ScrollTrigger.create({
     trigger: '#worksTrack', start: 'top top', end: 'bottom bottom',
     onUpdate: (self) => {
-      setWork(Math.min(n - 1, Math.floor(self.progress * n)));
+      setWork(Math.max(0, Math.min(n - 1, Math.floor(self.progress * (n + WORK_INTRO) - WORK_INTRO))));
       gsap.set('#worksBar', { scaleX: self.progress });
     }
   });

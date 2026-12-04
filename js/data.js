@@ -1,5 +1,6 @@
 // 사이트에 들어가는 내용은 전부 이 파일에 있습니다. 글을 고칠 때는 여기만 고치면 됩니다.
 window.PF = {
+  // screen은 3D 방의 모니터에, phone은 휴대폰에 뜨는 그림입니다. screen이 없으면 이름으로 화면을 만듭니다.
   cases: [
     {
       id: 'reeltime',
@@ -11,6 +12,7 @@ window.PF = {
       role: '기획 · 디자인 · 개발 · 심사 대응',
       fact: 'App Store 출시',
       cover: 'img/rt_poster.jpg',
+      screen: 'img/rt_poster.jpg', phone: 'img/rt_home.jpg',
       intro: '영화 한 편만큼 휴대폰을 잠급니다. 끝까지 버티면 그 시간이 포스터 한 장으로 남습니다.',
       process: [
         ['컨셉', '첫 화면은 흔한 AI풍이었습니다. 먹색과 크림색의 조용한 앱으로 다시 잡았습니다.'],
@@ -36,6 +38,7 @@ window.PF = {
       role: '기획 · 서버 환경 · 재판 버전 개발',
       fact: '토스 미니앱 출시',
       cover: 'img/cj_court.jpg',
+      phone: 'img/cj_court.jpg',
       intro: '후회한 결제 한 건을 법정에 세웁니다. AI 판사가 묻고, 유죄인지 무죄인지 판결합니다.',
       process: [
         ['전환', '첫날은 가계부였습니다. 둘째 날, 한 번 써도 기억에 남는 쪽으로 바꾸자고 했습니다.'],
@@ -61,6 +64,7 @@ window.PF = {
       role: '음성 분석 · 실시간 코칭 엔진',
       fact: 'JBNU AI·SW 경진대회 동상',
       cover: 'img/su_web.png',
+      screen: 'img/su_web.png', screenBg: '#ffffff',
       intro: '발표를 연습하는 동안 옆에서 듣습니다. 말이 빨라지면 그 자리에서 알려 줍니다.',
       process: [
         ['문제', '녹화를 다시 봐도 어디서 빨라졌는지 짚기 어려웠습니다.'],
@@ -84,6 +88,7 @@ window.PF = {
       role: '전부 · 맥용 서명과 공증까지',
       fact: 'Meta Global AI Developer Hackathon 제출',
       cover: 'img/sn_check.jpg',
+      screen: 'img/sn_check.jpg', screenPad: 0,
       intro: '강의를 요약하고, 문장마다 근거를 붙입니다. 근거가 없으면 없다고 말합니다.',
       process: [
         ['실패', '노트북 안에서만 요약하는 앱을 만들다 멈췄습니다. 16GB로는 긴 강의가 안 됐습니다.'],
