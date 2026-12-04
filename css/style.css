@@ -190,7 +190,7 @@ html.from-nav .transition { transform: translateY(0); }
 .skill__top { display: flex; justify-content: space-between; }
 .skill__no { color: var(--gray); font-size: 13rem; }
 .skill__plus { font-size: 18rem; transition: transform .6s var(--ease); }
-.skill__name { font-family: var(--display); font-weight: 700; font-size: 96rem; line-height: .9; margin-top: 150rem; white-space: nowrap; }
+.skill__name { font-family: var(--display); font-weight: 700; font-size: 78rem; line-height: .9; margin-top: 160rem; white-space: nowrap; }
 .skill__list { list-style: none; margin-top: 26rem; white-space: nowrap; text-transform: none; }
 .skill__list li { padding: 3rem 0; }
 .skill__body { position: absolute; left: 30rem; bottom: 30rem; width: 460rem; opacity: 0; transform: translateY(20rem); transition: opacity .3s, transform .3s; pointer-events: none; }
@@ -198,8 +198,8 @@ html.from-nav .transition { transform: translateY(0); }
 .skill__link { display: inline-flex; align-items: center; gap: 10rem; margin-top: 22rem; }
 .skill__link i { width: 34rem; height: 34rem; border-radius: 50%; border: 1px solid currentColor; display: grid; place-items: center; font-style: normal; }
 @media (min-width: 769px) and (hover: hover) {
-  .skills__row:hover .skill, .skills__row:focus-within .skill { flex-grow: .8; }
-  .skills__row .skill:hover, .skills__row .skill:focus-within { flex-grow: 1.95; background: var(--ink); color: var(--bg); }
+  .skills__row:hover .skill, .skills__row:focus-within .skill { flex-grow: .85; }
+  .skills__row .skill:hover, .skills__row .skill:focus-within { flex-grow: 1.75; background: var(--ink); color: var(--bg); }
   .skill:hover .skill__plus, .skill:focus-within .skill__plus { transform: rotate(45deg); }
   .skill:hover .skill__body, .skill:focus-within .skill__body { opacity: 1; transform: none; transition: opacity .6s .25s, transform .8s .25s var(--ease); pointer-events: auto; }
 }
