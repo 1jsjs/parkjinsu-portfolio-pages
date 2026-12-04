@@ -433,3 +433,12 @@ a.act-item:hover b { text-decoration: underline; text-underline-offset: 5rem; }
 @media (max-width: 768px) {
   .skills__head .mono { display: none; }
 }
+
+/* 상세: 묶음에 든 것들의 목록 */
+.case__items li { grid-template-columns: 150rem 320rem 1fr; }
+.case__items a { display: contents; }
+.case__items i { font-style: normal; margin-left: 6rem; }
+.case__items li:has(a):hover { color: var(--gray); }
+@media (max-width: 768px) {
+  .case__items li { grid-template-columns: 1fr; gap: 2rem; }
+}

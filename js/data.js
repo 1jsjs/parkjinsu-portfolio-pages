@@ -29,6 +29,113 @@ window.PF = {
       links: []
     },
     {
+      id: 'vispresso',
+      name: 'VISPRESSO',
+      title: '긴 영상을 짧게',
+      summary: '긴 방송 영상에서 쇼츠 후보를 찾아 주고, 사람이 검수해 내보내는 편집 시스템',
+      kind: '4인 팀 · 전주MBC 산학 연계',
+      period: '2026.03 – 06',
+      role: '롱폼 작업 · 검토 화면',
+      fact: 'SW캡스톤디자인 경진대회 우수상',
+      cover: 'img/vp_flow.png',
+      screen: 'img/vp_flow.png', screenBg: '#ffffff',
+      intro: '긴 방송 영상을 넣으면 AI가 쇼츠 후보를 고릅니다. 사람이 구간과 자막을 고쳐서 내보냅니다.',
+      process: [
+        ['문제', '방송사는 긴 영상을 쇼츠로 빨리 바꿔야 하는데, 구간을 찾고 검수하는 일은 손으로 반복하고 있었습니다.'],
+        ['구조', 'AI는 후보와 초안까지만 만듭니다. 마지막 판단은 사람이 합니다.'],
+        ['맡은 일', '긴 영상을 받아 작업을 구성하고 결과를 검토하는 화면을 만들었습니다. 팀 전체 코드에서 제가 쓴 몫은 작습니다.'],
+        ['결과', '예선을 거쳐 본선에서 발표했고 우수상을 받았습니다.']
+      ],
+      lesson: '내 몫이 작았던 프로젝트입니다. 무엇을 맡을지는 처음에 정해야 한다는 걸 배웠습니다.',
+      images: [
+        ['img/vp_flow.png', '작업 단계와 추천 구간 화면', 'wide'],
+        ['img/vp_award.jpg', '2026학년도 1학기 SW캡스톤디자인 경진대회 우수상', 'wide']
+      ],
+      links: [['팀 저장소', 'https://github.com/Me1e/jbnu_capstone_vispresso']]
+    },
+    {
+      id: 'thumbstap',
+      name: 'THUMBSTAP',
+      title: '엄지 두 번',
+      summary: '트랙패드를 엄지로 두 번 두드리면 앱 격자가 뜨는 맥 실행기',
+      kind: 'macOS 앱 · 개인 · 오픈소스',
+      period: '2026.07',
+      role: '전부',
+      fact: 'MIT 공개 · Homebrew 배포',
+      cover: null,
+      numbers: [['1.57', '손끝 최대'], ['1.64', '엄지 최소']],
+      intro: '맥에서 Launchpad가 사라져서 만들었습니다. 엄지로 트랙패드를 두 번 두드리면 앱 격자가 뜹니다.',
+      process: [
+        ['제스처', '세 손가락, 네 손가락 동작은 맥이 이미 씁니다. 아무도 안 쓰는 엄지 두드림을 골랐습니다.'],
+        ['구분', '손가락이 닿은 모양이 얼마나 길쭉한지로 엄지를 가립니다. 재 보니 손끝은 1.09~1.57, 엄지는 1.64~1.95로 겹치지 않았습니다.'],
+        ['오작동', '실제 클릭과 그 직후 0.15초는 인식을 멈춥니다. 아이콘을 끌다가 격자가 뜨는 일을 막았습니다.'],
+        ['배포', 'Homebrew로 설치할 수 있게 했습니다. 판별 로직은 기기 없이도 시험할 수 있게 따로 떼었습니다.']
+      ],
+      lesson: '비공개 프레임워크 위에 지은 도구라 맥이 바뀌면 깨질 수 있습니다. 그 위험은 README에 그대로 적었습니다.',
+      images: [],
+      links: [['GitHub', 'https://github.com/1jsjs/thumbstap']]
+    },
+    {
+      id: 'apps',
+      name: 'IDEA TO APP',
+      title: '아이디어를 앱으로',
+      summary: '떠오른 생각을 며칠 안에 누를 수 있는 앱으로 만들어 내놓은 기록',
+      kind: '개인 · 일부 팀',
+      period: '2026.05 – 11',
+      role: '기획 · 디자인 · 개발 · 출시',
+      fact: '토스 미니앱 출시 · 해커톤 수상',
+      cover: 'img/apps_wall.jpg',
+      screen: 'img/apps_wall.jpg', screenPad: 0, phone: 'img/cj_court.jpg',
+      intro: '생각이 떠오르면 며칠 안에 누를 수 있는 것으로 만듭니다. 그렇게 만든 앱들입니다.',
+      // 네 번째 값이 작업 이름이면 그 상세 페이지로, 주소면 새 창으로 갑니다.
+      items: [
+        ['소비 재판소', 'LLM 해커톤 장려상 · 토스 미니앱으로 새롭게 출시', '2026.08 · 10', 'sobi'],
+        ['미니카 그랑프리', '3D 경주 게임 · 원스토어·토스 미니앱 출시', '2026.10', null],
+        ['SpeakUp', '발표 코치 · JBNU AI·SW 경진대회 동상', '2026.06', 'speakup'],
+        ['Sourcenote', '근거 붙이는 강의 노트 · Meta 해커톤 제출', '2026.11', 'sourcenote'],
+        ['MyUI', '고령층 쇼핑 앱 · Pre-SKALA 해커톤', '2026.11', null]
+      ],
+      process: [
+        ['시작', '해커톤이나 대회의 주제에서 시작한 것이 많습니다.'],
+        ['만들기', '며칠 안에 눌러 볼 수 있는 데까지 만듭니다.'],
+        ['내놓기', '끝난 뒤에도 쓸 만하면 혼자 다듬어 스토어에 올립니다. 소비 재판소가 그렇게 토스에 나갔습니다.']
+      ],
+      lesson: '빨리 만드는 것보다, 만든 것을 끝까지 내놓는 쪽이 더 어려웠습니다.',
+      images: [
+        ['img/cj_court.jpg', '소비 재판소', 'tall'],
+        ['img/su_web.png', 'SpeakUp', 'wide'],
+        ['img/sn_check.jpg', 'Sourcenote', 'wide']
+      ],
+      links: []
+    },
+    {
+      id: 'opensource',
+      name: 'OPEN SOURCE',
+      title: '남의 코드 고치기',
+      summary: '남이 만든 프로젝트에서 문제를 찾아 고쳐 보낸 기록',
+      kind: '오픈소스 기여 · 개인',
+      period: '2026.06',
+      role: '원인 찾기 · 수정 · PR',
+      fact: 'PR 3건 병합',
+      cover: null,
+      numbers: [['3', '병합된 PR']],
+      intro: '남이 만든 프로젝트에서 문제를 찾아 고쳐 보냈습니다. 세 건이 받아들여졌습니다.',
+      items: [
+        ['apple/coremltools', 'layer_norm beta shape 검증 오류 수정', '2026.06', 'https://github.com/apple/coremltools/pull/2736'],
+        ['odysseus', '세션 정리 기준 시각의 타임존 버그 수정', '2026.06', 'https://github.com/odysseus-dev/odysseus/pull/2488'],
+        ['alhangeul-macos', '코드 리뷰 지침 문서 정리', '2026.06', 'https://github.com/postmelee/alhangeul-macos/pull/328']
+      ],
+      process: [
+        ['coremltools', 'layer_norm의 beta 모양 검사가 잘못돼 있었습니다. 파일 두 개, 12줄을 고쳤습니다.'],
+        ['odysseus', '세션을 정리할 때 기준 시각의 타임존이 어긋나 있었습니다. 36줄을 고쳤습니다.'],
+        ['alhangeul-macos', '자동 코드 리뷰가 문서 형식을 되풀이해 지적하지 않도록 리뷰 지침을 나눴습니다.'],
+        ['반응', 'coremltools 관리자가 "Thanks for fixing this."라고 답했습니다.']
+      ],
+      lesson: '고친 양은 작습니다. 남의 코드를 읽고 그 프로젝트의 방식에 맞춰 보내는 연습이었습니다.',
+      images: [],
+      links: []
+    },
+    {
       id: 'sobi',
       name: 'SOBI COURT',
       title: '후회한 소비의 재판',
@@ -172,7 +279,8 @@ window.PF = {
         ['ReelTime', 'iOS · App Store 출시', '2026.11', 'reeltime'],
         ['소비 재판소', '토스 미니앱으로 새롭게 출시', '2026.10', 'sobi'],
         ['미니카 그랑프리', '3D 경주 게임 · 원스토어·토스 미니앱 출시', '2026.10', null],
-        ['Sourcenote', '맥·윈도우 데스크톱 앱 공개', '2026.11', 'sourcenote']
+        ['Sourcenote', '맥·윈도우 데스크톱 앱 공개', '2026.11', 'sourcenote'],
+        ['Thumbstap', '맥 앱 실행기 · 공개 저장소', '2026.07', 'thumbstap']
       ]
     },
     {
@@ -208,7 +316,8 @@ window.PF = {
   ],
 
   record: [
-    ['JBNU AI·SW 경진대회', 'SW부문 동상', '2026'],
+    ['JBNU AI·SW 경진대회', 'SW부문 동상 · SpeakUp', '2026'],
+    ['SW캡스톤디자인 경진대회', '우수상 · Vispresso', '2026'],
     ['호남권 SW중심대학 LLM 해커톤', '장려상 · 소비 재판소', '2026'],
     ['App Store', 'ReelTime 출시 · 138개 국가·지역', '2026'],
     ['Meta Global AI Developer Hackathon', '선발 · 제출', '2026'],
@@ -218,3 +327,11 @@ window.PF = {
 
   stack: ['Swift', 'SwiftUI', 'FamilyControls', 'TypeScript', 'React', 'Next.js', 'Electron', 'Expo', 'Python', 'Kotlin', 'LLM', 'CloudKit']
 };
+
+// 작업 구간에 나오는 다섯 개와 그 순서입니다. 여기에 없는 작업은 상세 페이지만 남고,
+// 묶음(아이디어를 앱으로)이나 활동 목록에서 들어갑니다.
+(() => {
+  const P = window.PF, order = ['reeltime', 'vispresso', 'thumbstap', 'apps', 'opensource'];
+  P.more = P.cases.filter((c) => !order.includes(c.id));
+  P.cases = order.map((id) => P.cases.find((c) => c.id === id));
+})();
