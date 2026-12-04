@@ -129,6 +129,40 @@ window.PF = {
     }
   ],
 
+  // 스킬 칸. list는 늘 보이는 줄, text는 칸이 넓어졌을 때 나오는 글, case는 이어지는 작업입니다.
+  skills: [
+    {
+      no: '00-1', name: 'iOS',
+      list: ['Swift', 'SwiftUI', 'FamilyControls', 'CloudKit'],
+      text: '기획, 디자인, 개발, 심사 대응까지 혼자 해서 App Store에 냈습니다. 화면 잠금은 FamilyControls로, 기록 동기화는 CloudKit으로 만들었습니다.',
+      case: 'reeltime', caseName: 'ReelTime'
+    },
+    {
+      no: '00-2', name: 'WEB',
+      list: ['TypeScript', 'React', 'Next.js', 'Expo'],
+      text: '브라우저에서 바로 쓰는 서비스와 토스 미니앱을 만들었습니다. 발표 코치에서는 음성 분석과 실시간 코칭 엔진을 맡았습니다.',
+      case: 'speakup', caseName: 'SpeakUp'
+    },
+    {
+      no: '00-3', name: 'DESKTOP',
+      list: ['Electron', '맥 서명 · 공증', '윈도우 배포'],
+      text: '맥과 윈도우에서 내려받아 바로 쓰는 앱으로 냈습니다. 맥용은 서명과 공증까지 직접 했습니다.',
+      case: 'sourcenote', caseName: 'Sourcenote'
+    },
+    {
+      no: '00-4', name: 'AI',
+      list: ['LLM', 'Python', '규칙 엔진', '근거 붙이기'],
+      text: '판단은 규칙이 하고, AI는 글만 쓰게 나눕니다. 요약에는 문장마다 근거를 붙이고, 근거가 없으면 없다고 표시합니다.',
+      case: 'sobi', caseName: '소비 재판소'
+    },
+    {
+      no: '00-5', name: 'SHIP',
+      list: ['App Store 심사', '토스 미니앱 검토', '원스토어'],
+      text: '만든 것은 스토어에 올려서 끝냅니다. 반려되면 사유를 증명할 것과 고칠 것으로 나눠 답합니다.',
+      case: 'reeltime', caseName: 'ReelTime'
+    }
+  ],
+
   // 활동 분류. case 값이 있으면 눌렀을 때 상세 페이지로 갑니다.
   activity: [
     {

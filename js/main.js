@@ -50,6 +50,29 @@
   $('#worksTrack').style.height = `${(D.cases.length + 1 + WORK_INTRO) * 100}vh`;
 
   // 활동 분류 칸
+  // 스킬 칸: 넓은 화면에서는 올린 칸이 넓어지고, 좁은 화면에서는 누른 칸이 펼쳐진다
+  const skillsRow = $('#skillsRow');
+  if (skillsRow && D.skills) {
+    skillsRow.innerHTML = D.skills.map((s) => `
+      <article class="skill" tabindex="0">
+        <div class="skill__top"><span class="skill__no mono">${esc(s.no)}</span><span class="skill__plus mono">+</span></div>
+        <h3 class="skill__name">${esc(s.name)}</h3>
+        <ul class="skill__list mono">${s.list.map((l) => `<li>/ ${esc(l)}</li>`).join('')}</ul>
+        <div class="skill__body">
+          <p>${esc(s.text)}</p>
+          ${s.case ? `<a class="skill__link mono" href="case.html?p=${s.case}" data-nav>${esc(s.caseName)} <i>↗</i></a>` : ''}
+        </div>
+      </article>`).join('');
+    skillsRow.addEventListener('click', (e) => {
+      if (innerWidth > 768 || e.target.closest('a')) return;
+      const el = e.target.closest('.skill');
+      if (!el) return;
+      const open = el.classList.contains('is-open');
+      $$('.skill', skillsRow).forEach((x) => x.classList.remove('is-open'));
+      if (!open) el.classList.add('is-open');
+    });
+  }
+
   const cols = $('#activityCols');
   D.activity.forEach((a, i) => {
     const items = a.items.map(([name, result, when, id]) => {

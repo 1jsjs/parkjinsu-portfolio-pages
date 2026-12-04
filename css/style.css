@@ -181,6 +181,28 @@ html.from-nav .transition { transform: translateY(0); }
 .about__block .about__lead { font-weight: 600; font-size: 54rem; line-height: 1.22; letter-spacing: -.03em; margin-bottom: 30rem; }
 
 /* 활동 분류 */
+/* 스킬: 다섯 칸. 올린 칸이 넓어지고 나머지는 좁아진다 */
+.skills { padding: 180rem 0 0; }
+.skills__head { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: 30rem; }
+.skills__row { display: flex; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); height: 620rem; }
+.skill { flex: 1 1 0; min-width: 0; position: relative; padding: 30rem; border-right: 1px solid var(--line); overflow: hidden; outline: 0; transition: flex-grow .8s var(--ease), background-color .5s, color .5s; }
+.skill:last-child { border-right: 0; }
+.skill__top { display: flex; justify-content: space-between; }
+.skill__no { color: var(--gray); font-size: 13rem; }
+.skill__plus { font-size: 18rem; transition: transform .6s var(--ease); }
+.skill__name { font-family: var(--display); font-weight: 700; font-size: 96rem; line-height: .9; margin-top: 150rem; white-space: nowrap; }
+.skill__list { list-style: none; margin-top: 26rem; white-space: nowrap; text-transform: none; }
+.skill__list li { padding: 3rem 0; }
+.skill__body { position: absolute; left: 30rem; bottom: 30rem; width: 460rem; opacity: 0; transform: translateY(20rem); transition: opacity .3s, transform .3s; pointer-events: none; }
+.skill__body p { font-size: 20rem; line-height: 1.55; }
+.skill__link { display: inline-flex; align-items: center; gap: 10rem; margin-top: 22rem; }
+.skill__link i { width: 34rem; height: 34rem; border-radius: 50%; border: 1px solid currentColor; display: grid; place-items: center; font-style: normal; }
+@media (min-width: 769px) and (hover: hover) {
+  .skills__row:hover .skill, .skills__row:focus-within .skill { flex-grow: .8; }
+  .skills__row .skill:hover, .skills__row .skill:focus-within { flex-grow: 1.95; background: var(--ink); color: var(--bg); }
+  .skill:hover .skill__plus, .skill:focus-within .skill__plus { transform: rotate(45deg); }
+  .skill:hover .skill__body, .skill:focus-within .skill__body { opacity: 1; transform: none; transition: opacity .6s .25s, transform .8s .25s var(--ease); pointer-events: auto; }
+}
 .activity { padding: 180rem 0 0; }
 .activity__head, .record__head { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: 30rem; }
 .activity__cols { display: flex; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); height: 640rem; }
@@ -394,3 +416,20 @@ a.act-item:hover b { text-decoration: underline; text-underline-offset: 5rem; }
 .tw.is-caret { box-shadow: .1em 0 0 var(--ink); }
 .tw.is-blink { animation: tw-blink .5s steps(1) infinite; }
 @keyframes tw-blink { 50% { box-shadow: none; } }
+
+/* 스킬: 좁은 화면이나 손가락으로 쓰는 화면에서는 눌러서 펼친다 */
+@media (max-width: 768px), (hover: none) {
+  .skills { padding-top: 90rem; }
+  .skills__row { flex-direction: column; height: auto; }
+  .skill { border-right: 0; border-bottom: 1px solid var(--line); padding: 22rem 16rem; cursor: pointer; }
+  .skill:last-child { border-bottom: 0; }
+  .skill__name { font-size: 54rem; margin-top: 14rem; }
+  .skill__list { margin-top: 12rem; }
+  .skill__body { position: static; width: auto; max-height: 0; overflow: hidden; opacity: 0; transform: none; transition: max-height .6s var(--ease), opacity .4s, margin .4s; }
+  .skill.is-open .skill__body { max-height: 400rem; opacity: 1; margin-top: 18rem; pointer-events: auto; }
+  .skill.is-open .skill__plus { transform: rotate(45deg); }
+  .skill__body p { font-size: 17rem; }
+}
+@media (max-width: 768px) {
+  .skills__head .mono { display: none; }
+}
