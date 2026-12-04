@@ -322,7 +322,7 @@ window.PF = {
     ['Pre-SKALA 해커톤', '참가자 선정', '2026']
   ],
 
-  stack: ['Swift', 'TypeScript', 'React', 'Python', 'AI']
+  stack: ['Swift', 'TypeScript', 'React', 'Python', 'AI', 'Figma', 'UI/UX Design', 'Planning', 'Research']
 };
 
 // 작업 구간에 나오는 다섯 개와 그 순서입니다. 여기에 없는 작업은 상세 페이지만 남고,
