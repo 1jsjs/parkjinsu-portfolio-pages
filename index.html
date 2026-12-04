@@ -1,13 +1,194 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#730629">
-  <meta name="description" content="박진수의 AI 엔지니어링 프로젝트와 경험을 정리한 포트폴리오">
-  <title>박진수 · AI Engineering</title>
-  <link rel="stylesheet" href="./style.css?v=10">
-  <script defer src="./site.js?v=11"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박진수 · Product Maker</title>
+<meta name="description" content="끝까지 만들어서 내놓는 사람, 박진수의 포트폴리오입니다.">
+<link href="vendor/fonts/google/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="vendor/fonts/pretendard/pretendard.css">
+<link rel="stylesheet" href="css/style.css">
+<script>if (sessionStorage.getItem('pf-nav') || sessionStorage.getItem('pf-in')) document.documentElement.classList.add('from-nav');</script>
 </head>
-<body data-page="home"><div id="app"></div></body>
+<body class="page-home">
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__name"><span>PARK</span><span>JINSU</span></div>
+  <div class="loader__count"><span id="loaderCount">0</span>%</div>
+</div>
+<div class="transition" aria-hidden="true"></div>
+
+<header class="header">
+  <a class="header__logo" href="#top" data-scroll>PARK JINSU</a>
+  <nav class="header__nav" aria-label="주요 메뉴">
+    <a class="roll" href="#works" data-scroll><span data-text="WORKS">WORKS</span></a>
+    <a class="roll" href="#about" data-scroll><span data-text="ABOUT">ABOUT</span></a>
+    <a class="roll" href="#activity" data-scroll><span data-text="ACTIVITY">ACTIVITY</span></a>
+    <a class="roll" href="#record" data-scroll><span data-text="RECORD">RECORD</span></a>
+  </nav>
+  <a class="header__contact roll" href="#contact" data-scroll><span data-text="CONTACT ME">CONTACT ME</span></a>
+</header>
+
+<main id="top">
+
+  <!-- 첫 화면 -->
+  <section class="hero">
+    <div class="container hero__wrap">
+      <h1 class="hero__title" aria-label="Product Maker">
+        <span class="hero__year" id="heroYear" aria-hidden="true"></span>
+        <span class="hero__word" data-split>PRODUCT</span>
+        <span class="hero__word" data-split>MAKER</span>
+      </h1>
+
+      <div class="hero__grid">
+        <ul class="hero__roles hero-fade">
+          <li>/ iOS APP</li>
+          <li>/ WEB · MINI APP</li>
+          <li>/ AI AGENT</li>
+        </ul>
+
+        <div class="hero__based hero-fade"><span>BASED</span><span>IN</span><span>KOREA</span></div>
+
+        <div class="hero__desc hero-fade">
+          <p>기획부터 디자인, 개발, 출시까지 혼자 끝까지 만들어서 내놓습니다.</p>
+          <p class="mono">PLAN. BUILD. SHIP.</p>
+        </div>
+
+        <a class="hero__recent hero-fade" href="case.html?p=reeltime" data-nav>
+          <span class="mono gray">RECENT WORK</span>
+          <span class="hero__recent-name">REELTIME <i>↗</i></span>
+        </a>
+
+        <a class="hero__collab hero-fade" href="mailto:jinsu.build@gmail.com">
+          <span class="mono gray">CONTACT</span>
+          <span class="link-line">jinsu.build@gmail.com</span>
+        </a>
+
+        <figure class="hero__img hero-fade" id="heroImg">
+          <img src="img/rt_poster.jpg" alt="ReelTime 숫자 포스터 시안">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="dark-zone">
+
+    <!-- 떨어지는 기술 이름표 -->
+    <section class="stack" id="stack">
+      <div class="stack__sticky">
+        <div class="stack__meta mono"><span>1/5</span><span>MAKE/1</span></div>
+        <p class="stack__statement">끝까지 만들어서<br>내놓는 사람</p>
+        <div class="stack__field" id="stackField" aria-hidden="true"></div>
+        <p class="stack__hint mono gray">이름표를 잡아 던져 보세요</p>
+      </div>
+    </section>
+
+    <!-- 작업 -->
+    <section class="works" id="works">
+      <h2 class="big-title anim-title" data-split>RECENT WORKS</h2>
+      <div class="works__track" id="worksTrack">
+        <div class="works__stage">
+          <div class="works__meta mono"><span>2/5</span><span>MAKE/2</span></div>
+          <div class="works__frames" id="worksFrames"></div>
+          <div class="works__texts" id="worksTexts"></div>
+          <div class="works__counter mono"><span id="worksNow">1</span>/<span id="worksAll">5</span></div>
+          <div class="works__hint mono gray">SCROLL</div>
+          <div class="works__bar"><i id="worksBar"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 소개 -->
+    <section class="about" id="about">
+      <h2 class="big-title anim-title" data-split>ABOUT ME</h2>
+      <div class="container about__grid">
+        <div class="about__meta mono"><span>3/5</span><span>MAKE/3</span></div>
+        <div class="about__hello" data-reveal>
+          <p class="mono gray">HELLO!</p>
+          <p class="about__name">박진수입니다</p>
+        </div>
+        <div class="about__block" data-reveal>
+          <h3 class="mono gray">HOW I WORK</h3>
+          <p class="about__lead">만드는 것만큼<br>내놓는 것을 중요하게 봅니다.</p>
+          <p>iOS 앱을 혼자 기획하고 디자인하고 개발해서 App Store에 냈습니다. 심사에서 세 번 반려됐고, 반려 사유마다 증명할 것과 고칠 것을 나눠 답해서 통과했습니다.</p>
+        </div>
+        <div class="about__block" data-reveal>
+          <h3 class="mono gray">WHAT I LEARNED</h3>
+          <p>두 달 동안 대회 22개에 나가서 한 번도 상을 받지 못했습니다. 정확하게 만드는 것과 보는 사람에게 닿게 만드는 것이 다른 일이라는 걸 그때 알았습니다.</p>
+        </div>
+        <div class="about__block" data-reveal>
+          <h3 class="mono gray">WHAT I WANT</h3>
+          <p>혼자서 끝까지 만드는 것은 할 수 있게 됐습니다. 이제는 만드는 중에 다른 사람의 눈으로 확인받으며 같이 만드는 법을 배우고 싶습니다.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- 활동 분류 -->
+  <section class="activity" id="activity">
+    <div class="container activity__head">
+      <h2 class="mid-title anim-title" data-split>ACTIVITY</h2>
+      <div class="mono"><span>4/5</span>&nbsp;&nbsp;<span>MAKE/4</span></div>
+    </div>
+    <div class="activity__cols" id="activityCols"></div>
+  </section>
+
+  <!-- 기록 -->
+  <section class="record" id="record">
+    <div class="container">
+      <div class="record__head">
+        <h2 class="mid-title anim-title" data-split>RECORD</h2>
+        <div class="mono"><span>5/5</span>&nbsp;&nbsp;<span>MAKE/5</span></div>
+      </div>
+      <p class="record__lead" data-reveal>결과는<br>있는 그대로 적습니다</p>
+      <ul class="record__list" id="recordList"></ul>
+    </div>
+  </section>
+
+  <!-- 연락 -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="mono gray" data-reveal>LET'S START THE CONVERSATION</p>
+      <h2 class="contact__title anim-title" data-split>BUILD IT TOGETHER</h2>
+      <a class="contact__mail" href="mailto:jinsu.build@gmail.com" data-reveal>
+        <span class="link-line">jinsu.build@gmail.com</span><i>↗</i>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__top">
+    <nav class="footer__nav mono" aria-label="아래 메뉴">
+      <a href="#works" data-scroll>WORKS</a>
+      <a href="#about" data-scroll>ABOUT</a>
+      <a href="#activity" data-scroll>ACTIVITY</a>
+    </nav>
+    <div class="footer__links mono">
+      <a href="https://github.com/1jsjs" target="_blank" rel="noopener">GITHUB</a>
+      <a href="mailto:jinsu.build@gmail.com">EMAIL</a>
+      <a href="classic/resume.html">RESUME</a>
+    </div>
+    <div class="footer__clock mono">
+      <span class="gray">SEOUL, KOREA:</span>
+      <span>(GMT+9) <b id="clock">00:00</b></span>
+    </div>
+  </div>
+  <div class="footer__name" aria-hidden="true">PARK JINSU</div>
+  <div class="container footer__bottom mono gray">
+    <span>2026 박진수</span>
+    <a href="#top" data-scroll>BACK TO TOP ↑</a>
+  </div>
+</footer>
+
+<script src="vendor/gsap-3.12.5/gsap.min.js"></script>
+<script src="vendor/gsap-3.12.5/ScrollTrigger.min.js"></script>
+<script src="vendor/matter-0.19.0/matter.min.js"></script>
+<script src="vendor/lenis-1.1.14/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/main.js"></script>
+</body>
 </html>

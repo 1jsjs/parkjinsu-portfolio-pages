@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: '22'
       - name: Check JavaScript syntax
-        run: node --check site.js
+        run: for f in js/*.js classic/site.js; do node --check "$f"; done
       - name: Build static site
         run: npm run build
       - name: Configure Pages

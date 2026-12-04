@@ -51,3 +51,9 @@ npm run build
 ## 콘텐츠 출처
 
 프로젝트·역할·수상은 사용자의 경력 기록을 대조해 작성했습니다. 공개 내용을 수정할 때는 팀 성과와 개인 기여를 구분해 주세요.
+
+## 2026-12-05 구조 변경
+
+- 첫 화면(`index.html`, `case.html`, `css/`, `js/`, `img/`, `vendor/`)은 새 사이트입니다. 원본 작업 폴더는 `29 포트폴리오 사이트`이고, 글 내용은 `js/data.js`에 있습니다.
+- 작업 폴더에서 고친 뒤 `zsh scripts/sync-site.sh`로 가져오고, 커밋해서 푸시하면 배포됩니다.
+- 이전 이력서형 사이트는 `classic/`에 그대로 있습니다(`/classic/resume.html` 등). 옛 주소 `/resume.html`, `/portfolio.html`, `/notes.html`은 `classic/`으로 넘어갑니다.
