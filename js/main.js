@@ -156,12 +156,25 @@
     PFX.lock(true);
     scrollTo(0, 0);
     const count = { v: 0 };
+    // 글자를 원통 둘레에 한 자씩 세워 둥근 띠 두 개를 만든다
+    $$('.loader .ring').forEach((ring) => {
+      const spin = ring.firstElementChild;
+      const one = ring.dataset.text, text = one.repeat(Math.max(1, Math.round(44 / one.length)));
+      const slot = parseFloat(getComputedStyle(ring).fontSize) * 0.6; // 글자 한 칸 너비
+      const radius = (text.length * slot) / (2 * Math.PI);
+      spin.innerHTML = [...text].map((ch, i) => `<span style="transform:rotateY(${(i / text.length) * 360}deg) translateZ(${radius.toFixed(1)}px)">${ch === ' ' ? '&nbsp;' : ch}</span>`).join('');
+    });
+    const sway = gsap.to('#loaderTilt', { rotationX: '+=5', rotationZ: '-=4', duration: 2.6, ease: 'sine.inOut', yoyo: true, repeat: -1 });
     gsap.timeline()
-      .to('.loader__name span', { y: 0, duration: 1.1, ease: 'power4.out', stagger: 0.1 })
-      .to(count, { v: 100, duration: 1.5, ease: 'power2.inOut', onUpdate: () => { $('#loaderCount').textContent = Math.round(count.v); } }, 0.1)
-      .to('.loader__name span', { yPercent: -110, duration: 0.8, ease: 'power4.in', stagger: 0.06 }, '+=0.15')
-      .to('.loader', { yPercent: -100, duration: 0.9, ease: 'power4.inOut' }, '-=0.25')
-      .add(() => { PFX.lock(false); gsap.set('.loader', { display: 'none' }); sessionStorage.setItem('pf-in', '1'); })
+      .fromTo('.ring--a', { y: '120vh' }, { y: '-0.74em', duration: 1.5, ease: 'power4.out' }, 0.1)
+      .fromTo('.ring--b', { y: '120vh' }, { y: '0.74em', duration: 1.3, ease: 'power4.out' }, 0.35)
+      .to('.loader__count', { opacity: 1, duration: 0.4 }, 0.9)
+      .to(count, { v: 100, duration: 1.7, ease: 'power3.out', onUpdate: () => { $('#loaderCount').textContent = Math.round(count.v); } }, 0.9)
+      .to('.loader__count', { opacity: 0, duration: 0.25 }, '+=0.1')
+      .to('.ring--b', { y: '120vh', duration: 0.8, ease: 'power4.in' }, '<')
+      .to('.ring--a', { y: '120vh', duration: 0.8, ease: 'power4.in' }, '<0.08')
+      .to('.loader', { yPercent: -100, duration: 0.9, ease: 'power4.inOut' }, '-=0.3')
+      .add(() => { sway.kill(); PFX.lock(false); gsap.set('.loader', { display: 'none' }); sessionStorage.setItem('pf-in', '1'); })
       .add(heroIn(), '-=0.55');
   }
 
@@ -211,6 +224,39 @@
   // 구간이 보이기 시작할 때 첫 작업을 켠다. 중간으로 바로 뛰어든 경우(새로 고침, 스크롤 막대 끌기)에는
   // 위에서 이미 정한 작업을 첫 작업으로 되돌리지 않는다
   ScrollTrigger.create({ trigger: '#worksTrack', start: 'top 70%', once: true, onEnter: () => { if (current < 0) setWork(0); } });
+
+  /* ---------- 소개: 타자 치듯 한 자씩 나오는 글 ---------- */
+  if (!reduce) {
+    $$('.about__name, .about__block p').forEach((el) => {
+      // 글자를 한 자씩 감싸 둔다. 자리는 처음부터 차지하므로 치는 동안 줄이 밀리지 않는다
+      const wrap = (node) => {
+        [...node.childNodes].forEach((c) => {
+          if (c.nodeType === 3) {
+            const frag = document.createDocumentFragment();
+            [...c.textContent].forEach((ch) => { const s = document.createElement('span'); s.className = 'tw'; s.textContent = ch; frag.appendChild(s); });
+            c.replaceWith(frag);
+          } else if (c.nodeType === 1 && c.tagName !== 'BR') wrap(c);
+        });
+      };
+      el.setAttribute('aria-label', el.textContent);
+      wrap(el);
+      const chars = $$('.tw', el), pos = { i: 0 };
+      let shown = 0;
+      ScrollTrigger.create({
+        trigger: el, start: 'top 82%', once: true,
+        onEnter: () => gsap.to(pos, {
+          i: chars.length, duration: Math.min(2.4, chars.length * 0.022), ease: 'none',
+          onUpdate: () => {
+            const k = Math.floor(pos.i);
+            for (; shown < k; shown++) chars[shown].classList.add('is-on');
+            const old = el.querySelector('.is-caret'); if (old) old.classList.remove('is-caret');
+            if (k > 0 && k < chars.length) chars[k - 1].classList.add('is-caret');
+          },
+          onComplete: () => { chars.forEach((c) => c.classList.add('is-on')); const last = chars[chars.length - 1]; last.classList.add('is-caret', 'is-blink'); setTimeout(() => last.classList.remove('is-caret', 'is-blink'), 1400); }
+        })
+      });
+    });
+  }
 
   /* ---------- 떨어지는 이름표 ---------- */
   function stack() {

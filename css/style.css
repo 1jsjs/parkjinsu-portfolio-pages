@@ -55,9 +55,18 @@ a:hover .link-line::after { transform: scaleX(0); }
 
 /* 로더와 화면 전환 판 */
 .loader { position: fixed; inset: 0; z-index: 1000; background: #14130f; color: #f2efe8; display: flex; align-items: center; justify-content: center; }
-.loader__name { font-family: var(--display); font-weight: 700; font-size: 120rem; line-height: .85; display: flex; gap: 24rem; overflow: hidden; }
-.loader__name span { display: block; transform: translateY(110%); }
-.loader__count { position: absolute; bottom: 60rem; left: 50%; transform: translateX(-50%); font-family: var(--display); font-weight: 700; font-size: 26rem; }
+.loader { overflow: hidden; }
+/* 둥근 글자 띠 두 개: 글자를 원통 둘레에 세우고 서로 다른 빠르기로 돌린다 */
+.loader__scene { position: absolute; inset: 0; perspective: 1500rem; display: grid; place-items: center; }
+.loader__tilt, .ring, .ring__spin { transform-style: preserve-3d; }
+.loader__tilt { position: relative; width: 0; height: 0; transform: rotateX(-16deg) rotateZ(9deg); }
+.ring { position: absolute; left: 0; top: 0; font-family: var(--display); font-weight: 700; font-size: 96rem; line-height: 1; transform: translateY(120vh); }
+.ring__spin { animation: ring-spin 14s linear infinite; }
+.ring--b .ring__spin { animation-duration: 9s; animation-direction: reverse; }
+.ring--b { color: #8a857b; }
+.ring__spin span { position: absolute; left: -.3em; top: -.5em; width: .6em; text-align: center; }
+@keyframes ring-spin { to { transform: rotateY(-360deg); } }
+.loader__count { position: absolute; bottom: 60rem; left: 50%; transform: translateX(-50%); font-family: var(--mono); font-size: 20rem; opacity: 0; }
 .transition { position: fixed; inset: 0; z-index: 900; background: #14130f; transform: translateY(100%); pointer-events: none; }
 html.from-nav .loader { display: none; }
 html.from-nav .transition { transform: translateY(0); }
@@ -283,7 +292,7 @@ a.act-item:hover b { text-decoration: underline; text-underline-offset: 5rem; }
   .header { padding: 16rem; }
   .header__nav { display: none; }
   .header a { font-size: 16rem; }
-  .loader__name { font-size: 64rem; flex-direction: column; gap: 0; align-items: center; }
+  .ring { font-size: 40rem; }
   .hero { padding-top: 100rem; }
   .hero__title { flex-direction: column; align-items: center; gap: 0; font-size: 112rem; }
   .hero__year { left: 0; top: -26rem; font-size: 18rem; height: 18rem; }
@@ -378,3 +387,10 @@ a.act-item:hover b { text-decoration: underline; text-underline-offset: 5rem; }
   .works__stage.has-room .work-text__info { width: auto; bottom: 110rem; }
   .works__stage.has-room .work-text__info p { font-size: 17rem; }
 }
+
+/* 소개의 타자 글 */
+.tw { opacity: 0; }
+.tw.is-on { opacity: 1; }
+.tw.is-caret { box-shadow: .1em 0 0 var(--ink); }
+.tw.is-blink { animation: tw-blink .5s steps(1) infinite; }
+@keyframes tw-blink { 50% { box-shadow: none; } }
