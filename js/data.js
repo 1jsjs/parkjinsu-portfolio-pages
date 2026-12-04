@@ -36,7 +36,7 @@ window.PF = {
       kind: '5인 팀 해커톤 → 개인 출시',
       period: '2026.08 · 10',
       role: '기획 · 서버 환경 · 재판 버전 개발',
-      fact: '토스 미니앱 출시',
+      fact: 'LLM 해커톤 장려상 · 토스 미니앱으로 새롭게 출시',
       cover: 'img/cj_court.jpg',
       phone: 'img/cj_court.jpg',
       intro: '후회한 결제 한 건을 법정에 세웁니다. AI 판사가 묻고, 유죄인지 무죄인지 판결합니다.',
@@ -170,7 +170,7 @@ window.PF = {
       text: '기획부터 출시까지 혼자 끝낸 것들입니다.',
       items: [
         ['ReelTime', 'iOS · App Store 출시', '2026.11', 'reeltime'],
-        ['소비 재판소', '토스 미니앱 출시', '2026.10', 'sobi'],
+        ['소비 재판소', '토스 미니앱으로 새롭게 출시', '2026.10', 'sobi'],
         ['미니카 그랑프리', '3D 경주 게임 · 원스토어·토스 미니앱 출시', '2026.10', null],
         ['Sourcenote', '맥·윈도우 데스크톱 앱 공개', '2026.11', 'sourcenote']
       ]
@@ -180,7 +180,7 @@ window.PF = {
       text: '며칠 안에 팀이나 혼자서 만든 것들입니다.',
       items: [
         ['SpeakUp', 'JBNU AI·SW 경진대회 동상', '2026.06', 'speakup'],
-        ['소비 재판소', '호남권 SW중심대학 LLM 해커톤', '2026.08', 'sobi'],
+        ['소비 재판소', '호남권 SW중심대학 LLM 해커톤 장려상', '2026.08', 'sobi'],
         ['Sourcenote', 'Meta Global AI Developer Hackathon 제출', '2026.11', 'sourcenote'],
         ['MyUI', 'Pre-SKALA 해커톤 · 참가자 선정', '2026.11', null]
       ]
@@ -209,6 +209,7 @@ window.PF = {
 
   record: [
     ['JBNU AI·SW 경진대회', 'SW부문 동상', '2026'],
+    ['호남권 SW중심대학 LLM 해커톤', '장려상 · 소비 재판소', '2026'],
     ['App Store', 'ReelTime 출시 · 138개 국가·지역', '2026'],
     ['Meta Global AI Developer Hackathon', '선발 · 제출', '2026'],
     ['SCPC AI 챌린지', '2차 예선 진출', '2026'],
