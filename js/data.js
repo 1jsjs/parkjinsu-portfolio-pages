@@ -9,7 +9,7 @@ window.PF = {
       summary: '영화 한 편의 상영 시간만큼 휴대폰을 잠그는 iOS 집중 앱',
       kind: 'iOS 앱 · 개인',
       period: '2026.10 – 11',
-      role: '기획 · 디자인 · 개발 · 심사 대응',
+      role: '기획 · 디자인 · 개발 · 출시',
       fact: 'App Store 출시',
       cover: 'img/rt_poster.jpg',
       screen: 'img/rt_poster.jpg', phone: 'img/rt_home.jpg',
@@ -17,10 +17,9 @@ window.PF = {
       process: [
         ['컨셉', '첫 화면은 흔한 AI풍이었습니다. 먹색과 크림색의 조용한 앱으로 다시 잡았습니다.'],
         ['포스터', '세 가지 방식을 버리고, 집중한 분을 큰 숫자로 찍기로 했습니다.'],
-        ['심사', '세 번 반려됐습니다. 둘은 증거로 소명했고 하나는 고쳐서 냈습니다.'],
         ['검증', '영화 검색 1만 건에서 첫 결과 정답 91.1%. 강제 종료·재부팅·앱 삭제는 실기기로 시험했습니다.']
       ],
-      lesson: '반려는 증명할 것과 고칠 것으로 나누면 빨리 풀렸습니다. 디자인은 물어볼 사람이 있었다면 더 빨랐을 겁니다.',
+      lesson: '디자인은 물어볼 사람이 있었다면 더 빨랐을 겁니다.',
       images: [
         ['img/rt_home.jpg', '홈 화면', 'tall'],
         ['img/rt_screening.jpg', '상영 중 화면', 'tall'],
@@ -35,7 +34,7 @@ window.PF = {
       summary: '긴 방송 영상에서 쇼츠 후보를 찾아 주고, 사람이 검수해 내보내는 편집 시스템',
       kind: '4인 팀 · 전주MBC 산학 연계',
       period: '2026.03 – 06',
-      role: '롱폼 작업 · 검토 화면',
+      role: '기획 · 검토 화면 개발 · 회의 정리',
       fact: 'SW캡스톤디자인 경진대회 우수상',
       cover: 'img/vp_flow.png',
       screen: 'img/vp_flow.png', screenBg: '#ffffff',
@@ -43,10 +42,10 @@ window.PF = {
       process: [
         ['문제', '방송사는 긴 영상을 쇼츠로 빨리 바꿔야 하는데, 구간을 찾고 검수하는 일은 손으로 반복하고 있었습니다.'],
         ['구조', 'AI는 후보와 초안까지만 만듭니다. 마지막 판단은 사람이 합니다.'],
-        ['맡은 일', '긴 영상을 받아 작업을 구성하고 결과를 검토하는 화면을 만들었습니다. 팀 전체 코드에서 제가 쓴 몫은 작습니다.'],
+        ['맡은 일', '기획에 참여했고, 긴 영상을 받아 작업을 구성하고 결과를 검토하는 화면을 만들었습니다. 전주MBC와의 회의를 포함해 모든 회의의 회의록과 할 일을 정리했고, 결과 포스터를 만들었습니다.'],
         ['결과', '예선을 거쳐 본선에서 발표했고 우수상을 받았습니다.']
       ],
-      lesson: '내 몫이 작았던 프로젝트입니다. 무엇을 맡을지는 처음에 정해야 한다는 걸 배웠습니다.',
+      lesson: '코드보다 정리와 조율을 더 많이 맡았습니다. 무엇을 맡을지는 처음에 정해야 한다는 걸 배웠습니다.',
       images: [
         ['img/vp_flow.png', '작업 단계와 추천 구간 화면', 'wide'],
         ['img/vp_award.jpg', '2026학년도 1학기 SW캡스톤디자인 경진대회 우수상', 'wide']
@@ -100,7 +99,7 @@ window.PF = {
         ['만들기', '며칠 안에 눌러 볼 수 있는 데까지 만듭니다.'],
         ['내놓기', '끝난 뒤에도 쓸 만하면 혼자 다듬어 스토어에 올립니다. 소비 재판소가 그렇게 토스에 나갔습니다.']
       ],
-      lesson: '빨리 만드는 것보다, 만든 것을 끝까지 내놓는 쪽이 더 어려웠습니다.',
+      lesson: '빨리 만드는 것보다, 만든 것을 끝까지 내놓고 디벨롭하거나 유지보수하는 것이 더 어려웠습니다.',
       images: [
         ['img/cj_court.jpg', '소비 재판소', 'tall'],
         ['img/su_web.png', 'SpeakUp', 'wide'],
@@ -119,7 +118,7 @@ window.PF = {
       fact: 'PR 3건 병합',
       cover: null,
       numbers: [['3', '병합된 PR']],
-      intro: '남이 만든 프로젝트에서 문제를 찾아 고쳐 보냈습니다. 세 건이 받아들여졌습니다.',
+      intro: '화제가 된 저장소를 읽거나 직접 쓰다가 문제를 찾아 고쳐 보냈습니다. 세 건이 받아들여졌습니다.',
       items: [
         ['apple/coremltools', 'layer_norm beta shape 검증 오류 수정', '2026.06', 'https://github.com/apple/coremltools/pull/2736'],
         ['odysseus', '세션 정리 기준 시각의 타임존 버그 수정', '2026.06', 'https://github.com/odysseus-dev/odysseus/pull/2488'],
@@ -241,7 +240,7 @@ window.PF = {
     {
       no: '00-1', name: 'iOS',
       list: ['Swift', 'SwiftUI', 'FamilyControls', 'CloudKit'],
-      text: '기획, 디자인, 개발, 심사 대응까지 혼자 해서 App Store에 냈습니다. 화면 잠금은 FamilyControls로, 기록 동기화는 CloudKit으로 만들었습니다.',
+      text: '기획, 디자인, 개발, 출시까지 혼자 해서 App Store에 냈습니다. 화면 잠금은 FamilyControls로, 기록 동기화는 CloudKit으로 만들었습니다.',
       case: 'reeltime', caseName: 'ReelTime'
     },
     {
@@ -265,7 +264,7 @@ window.PF = {
     {
       no: '00-5', name: 'SHIP',
       list: ['App Store 심사', '토스 미니앱 검토', '원스토어'],
-      text: '만든 것은 스토어에 올려서 끝냅니다. 반려되면 사유를 증명할 것과 고칠 것으로 나눠 답합니다.',
+      text: '만든 것은 스토어에 올려서 끝냅니다. 등급 분류와 검토 절차까지 직접 거칩니다.',
       case: 'reeltime', caseName: 'ReelTime'
     }
   ],
