@@ -137,10 +137,6 @@
   // 기록
   $('#recordList').innerHTML = D.record.map(([n, r, y]) => `<li><b>${esc(n)}</b><span>${esc(r)}</span><em>${esc(y)}</em></li>`).join('');
 
-  // 첫 화면의 굴러가는 연도
-  const year = String(new Date().getFullYear());
-  $('#heroYear').innerHTML = '©' + [...year].map(() => `<span class="col">${[...'0123456789'].map((d) => `<span>${d}</span>`).join('')}</span>`).join('');
-
   /* ---------- 공통 준비 ---------- */
   PFX.split();
   PFX.smooth();
@@ -153,9 +149,6 @@
     const tl = gsap.timeline();
     tl.to('.hero__word .letter', { y: 0, duration: 1.6, ease: 'power4.inOut', stagger: { each: 0.03, from: 'center' } })
       .to('.hero-fade', { opacity: 1, duration: 1, ease: 'power3.out', stagger: 0.06 }, '-=0.8');
-    $$('#heroYear .col').forEach((col, i) => {
-      tl.to(col, { yPercent: -10 * Number(year[i]), duration: 1.6, ease: 'power4.inOut' }, 0.15 + i * 0.08);
-    });
     return tl;
   }
 
