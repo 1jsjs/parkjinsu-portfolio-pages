@@ -84,7 +84,7 @@ window.PF = {
       role: '기획 · 디자인 · 개발 · 출시',
       fact: '토스 미니앱 출시 · 해커톤 수상',
       cover: 'img/screen/apps.jpg',
-      screen: 'img/screen/apps.jpg', screenPad: 0, phone: 'img/cj_court.jpg',
+      screen: 'img/screen/apps.jpg', screenPad: 0, phone: 'img/screen/sobi.jpg',
       intro: '생각이 떠오르면 며칠 안에 누를 수 있는 것으로 만듭니다. 그렇게 만든 앱들입니다.',
       // 네 번째 값이 작업 이름이면 그 상세 페이지로, 주소면 새 창으로 갑니다.
       items: [
@@ -101,7 +101,7 @@ window.PF = {
       ],
       lesson: '빨리 만드는 것보다, 만든 것을 끝까지 내놓고 디벨롭하거나 유지보수하는 것이 더 어려웠습니다.',
       images: [
-        ['img/cj_court.jpg', '소비 재판소', 'tall'],
+        ['img/screen/sobi.jpg', '소비 재판소', 'tall'],
         ['img/su_web.png', 'SpeakUp', 'wide'],
         ['img/sn_check.jpg', 'Sourcenote', 'wide']
       ],
@@ -143,8 +143,8 @@ window.PF = {
       period: '2026.08 · 10',
       role: '기획 · 서버 환경 · 재판 버전 개발',
       fact: 'LLM 해커톤 장려상 · 토스 미니앱으로 새롭게 출시',
-      cover: 'img/cj_court.jpg',
-      phone: 'img/cj_court.jpg',
+      cover: 'img/screen/sobi.jpg',
+      phone: 'img/screen/sobi.jpg',
       intro: '후회한 결제 한 건을 법정에 세웁니다. AI 판사가 묻고, 유죄인지 무죄인지 판결합니다.',
       process: [
         ['전환', '첫날은 가계부였습니다. 둘째 날, 한 번 써도 기억에 남는 쪽으로 바꾸자고 했습니다.'],
@@ -154,9 +154,7 @@ window.PF = {
       ],
       lesson: '방향은 맞았지만 바꾼 시점이 늦었습니다. 바꿀지 말지는 첫날에 정합니다.',
       images: [
-        ['img/cj_day1.png', '첫날의 가계부 화면', 'tall'],
-        ['img/cj_interrogate.jpg', '재판 심문 화면', 'tall'],
-        ['img/cj_court.jpg', '법정 화면', 'tall']
+        ['img/cj_day1.png', '판결문 화면', 'tall']
       ],
       links: [['GitHub', 'https://github.com/1jsjs/sobi-tribunal']]
     },
