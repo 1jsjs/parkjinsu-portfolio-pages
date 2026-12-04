@@ -11,8 +11,8 @@ window.PF = {
       period: '2026.10 – 11',
       role: '기획 · 디자인 · 개발 · 출시',
       fact: 'App Store 출시',
-      cover: 'img/rt_poster.jpg',
-      screen: 'img/rt_poster.jpg', phone: 'img/rt_home.jpg',
+      cover: 'img/screen/reeltime.jpg',
+      screen: 'img/screen/reeltime.jpg', screenPad: 0, phone: 'img/rt_home.jpg',
       intro: '영화 한 편만큼 휴대폰을 잠급니다. 끝까지 버티면 그 시간이 포스터 한 장으로 남습니다.',
       process: [
         ['컨셉', '첫 화면은 흔한 AI풍이었습니다. 먹색과 크림색의 조용한 앱으로 다시 잡았습니다.'],
@@ -36,8 +36,8 @@ window.PF = {
       period: '2026.03 – 06',
       role: '기획 · 검토 화면 개발 · 회의 정리',
       fact: 'SW캡스톤디자인 경진대회 우수상',
-      cover: 'img/vp_flow.png',
-      screen: 'img/vp_flow.png', screenBg: '#ffffff',
+      cover: 'img/screen/vispresso.jpg',
+      screen: 'img/screen/vispresso.jpg', screenPad: 0,
       intro: '긴 방송 영상을 넣으면 AI가 쇼츠 후보를 고릅니다. 사람이 구간과 자막을 고쳐서 내보냅니다.',
       process: [
         ['문제', '방송사는 긴 영상을 쇼츠로 빨리 바꿔야 하는데, 구간을 찾고 검수하는 일은 손으로 반복하고 있었습니다.'],
@@ -61,8 +61,8 @@ window.PF = {
       period: '2026.07',
       role: '전부',
       fact: 'MIT 공개 · Homebrew 배포',
-      cover: null,
-      numbers: [['1.57', '손끝 최대'], ['1.64', '엄지 최소']],
+      cover: 'img/screen/thumbstap.jpg',
+      screen: 'img/screen/thumbstap.jpg', screenPad: 0,
       intro: '맥에서 Launchpad가 사라져서 만들었습니다. 엄지로 트랙패드를 두 번 두드리면 앱 격자가 뜹니다.',
       process: [
         ['제스처', '세 손가락, 네 손가락 동작은 맥이 이미 씁니다. 아무도 안 쓰는 엄지 두드림을 골랐습니다.'],
@@ -83,8 +83,8 @@ window.PF = {
       period: '2026.05 – 11',
       role: '기획 · 디자인 · 개발 · 출시',
       fact: '토스 미니앱 출시 · 해커톤 수상',
-      cover: 'img/apps_wall.jpg',
-      screen: 'img/apps_wall.jpg', screenPad: 0, phone: 'img/cj_court.jpg',
+      cover: 'img/screen/apps.jpg',
+      screen: 'img/screen/apps.jpg', screenPad: 0, phone: 'img/cj_court.jpg',
       intro: '생각이 떠오르면 며칠 안에 누를 수 있는 것으로 만듭니다. 그렇게 만든 앱들입니다.',
       // 네 번째 값이 작업 이름이면 그 상세 페이지로, 주소면 새 창으로 갑니다.
       items: [
@@ -116,8 +116,8 @@ window.PF = {
       period: '2026.06',
       role: '원인 찾기 · 수정 · PR',
       fact: 'PR 3건 병합',
-      cover: null,
-      numbers: [['3', '병합된 PR']],
+      cover: 'img/screen/opensource.jpg',
+      screen: 'img/screen/opensource.jpg', screenPad: 0,
       intro: '화제가 된 저장소를 읽거나 직접 쓰다가 문제를 찾아 고쳐 보냈습니다. 세 건이 받아들여졌습니다.',
       items: [
         ['apple/coremltools', 'layer_norm beta shape 검증 오류 수정', '2026.06', 'https://github.com/apple/coremltools/pull/2736'],
