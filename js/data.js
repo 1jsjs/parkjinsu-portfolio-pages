@@ -248,24 +248,25 @@ window.PF = {
       case: 'reeltime', caseName: 'ReelTime'
     },
     {
-      no: '00-3', name: 'BUILD',
-      list: ['Swift', 'TypeScript · React', 'Python'],
-      text: 'iOS 앱, 웹과 토스 미니앱, 맥·윈도우 데스크톱 앱을 만들었습니다. ReelTime의 화면 잠금은 FamilyControls로, 기록 동기화는 CloudKit으로 만들었습니다.',
+      no: '00-3', name: 'APP',
+      list: ['Swift', 'iOS · macOS', 'App Store'],
+      text: 'iOS 앱은 App Store에, 맥 앱은 Homebrew로 냈습니다. ReelTime의 화면 잠금은 FamilyControls로, 기록 동기화는 CloudKit으로 만들었습니다.',
+      case: 'thumbstap', caseName: 'Thumbstap'
+    },
+    {
+      no: '00-4', name: 'WEB',
+      list: ['TypeScript', 'React', '토스 미니앱'],
+      text: '브라우저에서 바로 쓰는 서비스와 토스 미니앱을 만들어 내놓았습니다. 해커톤에서는 며칠 안에 쓸 수 있는 화면까지 만듭니다.',
       case: 'apps', caseName: '아이디어를 앱으로'
     },
     {
-      no: '00-4', name: 'AI',
-      list: ['LLM', '규칙 엔진', '근거 붙이기'],
+      no: '00-5', name: 'AI AGENT',
+      list: ['Python', 'LLM', '규칙 엔진'],
       text: '판단은 규칙이 하고, AI는 글만 쓰게 나눕니다. 요약에는 문장마다 근거를 붙이고, 근거가 없으면 없다고 표시합니다.',
       case: 'sobi', caseName: '소비 재판소'
-    },
-    {
-      no: '00-5', name: 'SHIP',
-      list: ['App Store', '토스 미니앱', 'Homebrew'],
-      text: '만든 것은 사람들이 받을 수 있는 곳에 올려서 끝냅니다. 등급 분류와 검토 절차까지 직접 거칩니다.',
-      case: 'thumbstap', caseName: 'Thumbstap'
     }
   ],
+
 
 
   // 활동 분류. case 값이 있으면 눌렀을 때 상세 페이지로 갑니다.
