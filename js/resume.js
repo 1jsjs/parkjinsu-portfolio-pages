@@ -35,7 +35,7 @@
       <button class="resume__print mono" type="button" id="printBtn">${D.t('PDF로 저장', 'Save as PDF')} ↓</button>
     </div>
     ${block('PROFILE', `
-      <p class="resume__lead">${D.t('기획부터 디자인, 개발, 출시까지 혼자 끝까지 만들어서 내놓습니다.', 'I plan, design, build and release things on my own, all the way to the end.')}</p>
+      <p class="resume__lead">${D.t('기획부터 디자인, 개발, 출시까지 혼자 끝까지 만들어서 내놓습니다.', 'I plan, design, build and ship things on my own, from start to finish.')}</p>
       <ul class="resume__contact mono">
         <li><a href="mailto:jinsu.build@gmail.com">jinsu.build@gmail.com</a></li>
         <li><a href="https://github.com/1jsjs" target="_blank" rel="noopener">github.com/1jsjs</a></li>
