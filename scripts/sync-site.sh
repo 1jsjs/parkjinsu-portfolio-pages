@@ -12,10 +12,5 @@ mkdir -p "$DST/vendor"
 for d in fonts gsap-3.12.5 lenis-1.1.14 matter-0.19.0 three-0.160.0; do
   rsync -a --delete --exclude '.DS_Store' "$SRC/vendor/$d/" "$DST/vendor/$d/"
 done
-cp "$SRC/index.html" "$SRC/case.html" "$DST/"
+cp "$SRC/index.html" "$SRC/case.html" "$SRC/resume.html" "$DST/"
 echo "가져오기 완료: $SRC -> $DST"
-# 이전 이력서 화면(classic)으로 가는 링크를 바닥글에 넣는다. 작업 폴더에는 classic이 없어 여기서만 넣는다.
-for f in index.html case.html; do
-  sed -i '' 's|<a href="mailto:jinsu.build@gmail.com">EMAIL</a>|<a href="mailto:jinsu.build@gmail.com">EMAIL</a>\
-      <a href="classic/resume.html">RESUME</a>|' "$DST/$f"
-done

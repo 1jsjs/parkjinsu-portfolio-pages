@@ -1,6 +1,57 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><title>박진수</title>
-<meta http-equiv="refresh" content="0; url=./classic/resume.html">
-<link rel="canonical" href="https://parkjinsu.com/classic/resume.html">
-<script>location.replace('./classic/resume.html' + location.hash);</script>
-</head><body><a href="./classic/resume.html">이동</a></body></html>
+<html lang="ko" class="from-nav">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박진수 · 이력서</title>
+<link href="vendor/fonts/google/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="vendor/fonts/pretendard/pretendard.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-case page-resume">
+
+<div class="transition" aria-hidden="true"></div>
+
+<header class="header">
+  <a class="header__logo" href="index.html" data-nav>PARK JINSU</a>
+  <nav class="header__nav" aria-label="주요 메뉴">
+    <a class="roll" href="index.html#works" data-nav><span data-text="WORKS">WORKS</span></a>
+    <a class="roll" href="index.html#activity" data-nav><span data-text="ACTIVITY">ACTIVITY</span></a>
+  </nav>
+  <a class="header__contact roll" href="index.html#contact" data-nav><span data-text="CONTACT ME">CONTACT ME</span></a>
+</header>
+
+<!-- 내용은 js/resume.js가 js/data.js에서 가져와 채운다. 인쇄하면 A4 한 장이 된다. -->
+<main id="resume" class="case resume container"></main>
+
+<footer class="footer">
+  <div class="container footer__top">
+    <nav class="footer__nav mono" aria-label="아래 메뉴">
+      <a href="index.html#works" data-nav>WORKS</a>
+      <a href="index.html#about" data-nav>ABOUT</a>
+      <a href="index.html#activity" data-nav>ACTIVITY</a>
+    </nav>
+    <div class="footer__links mono">
+      <a href="https://github.com/1jsjs" target="_blank" rel="noopener">GITHUB</a>
+      <a href="mailto:jinsu.build@gmail.com">EMAIL</a>
+      <a href="resume.html">RESUME</a>
+    </div>
+    <div class="footer__clock mono">
+      <span class="gray">SEOUL, KOREA:</span>
+      <span>(GMT+9) <b id="clock">00:00</b></span>
+    </div>
+  </div>
+  <div class="container footer__bottom mono gray">
+    <span></span>
+    <a href="index.html" data-nav>INDEX ↗</a>
+  </div>
+</footer>
+
+<script src="vendor/gsap-3.12.5/gsap.min.js"></script>
+<script src="vendor/gsap-3.12.5/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis-1.1.14/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/resume.js"></script>
+</body>
+</html>
