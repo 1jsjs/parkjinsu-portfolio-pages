@@ -41,7 +41,7 @@
   $('#case').innerHTML = `
     <section class="case container">
       <a class="case__back mono" href="index.html#works" data-nav>← INDEX</a>
-      <h1 class="case__name" data-split>${esc(c.name)}</h1>
+      <h1 class="case__name${c.name.split(' ').some((w) => w.length >= 10) ? ' is-long' : ''}" data-split>${esc(c.name)}</h1>
       <div class="case__head">
         <p class="case__title case-fade">${esc(c.title)}</p>
         <dl class="case__facts case-fade">
