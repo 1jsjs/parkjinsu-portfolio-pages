@@ -165,7 +165,7 @@
     gsap.set('.loader', { display: 'none' });
     PFX.arrive(heroIn);
     // 주소에 #works 같은 자리가 붙어 있으면 그 자리로 내려간다
-    const spot = viaLink && location.hash.length > 1 && document.querySelector(location.hash);
+    const spot = viaLink && location.hash.length > 1 && document.getElementById(location.hash.slice(1));
     if (spot) [60, 400].forEach((ms) => setTimeout(() => scrollTo(0, spot.getBoundingClientRect().top + scrollY), ms));
   } else {
     // 로더: 이름이 올라오고, 숫자가 100까지 센 뒤, 판이 위로 빠진다
