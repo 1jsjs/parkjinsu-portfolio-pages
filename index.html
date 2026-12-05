@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-en-title="Park Jinsu · Product Maker">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>박진수 · Product Maker</title>
-<meta name="description" content="끝까지 만들어서 내놓는 사람, 박진수의 포트폴리오입니다.">
+<meta name="description" content="끝까지 만들어서 내놓는 사람, 박진수의 포트폴리오입니다. Portfolio of Park Jinsu, product maker.">
 <link href="vendor/fonts/google/fonts.css" rel="stylesheet">
 <link rel="stylesheet" href="vendor/fonts/pretendard/pretendard.css">
 <link rel="stylesheet" href="css/style.css">
@@ -31,7 +31,12 @@
     <a class="roll" href="#activity" data-scroll><span data-text="ACTIVITY">ACTIVITY</span></a>
     <a class="roll" href="#record" data-scroll><span data-text="RECORD">RECORD</span></a>
   </nav>
-  <a class="header__contact roll" href="#contact" data-scroll><span data-text="CONTACT ME">CONTACT ME</span></a>
+  <div class="header__right">
+    <span class="lang" role="group" aria-label="언어" data-en-label="Language">
+      <button type="button" data-lang="ko">KR</button><i>/</i><button type="button" data-lang="en">EN</button>
+    </span>
+    <a class="header__contact roll" href="#contact" data-scroll><span data-text="CONTACT ME">CONTACT ME</span></a>
+  </div>
 </header>
 
 <main id="top">
@@ -54,7 +59,7 @@
         <div class="hero__based hero-fade"><span>BASED</span><span>IN</span><span>KOREA</span></div>
 
         <div class="hero__desc hero-fade">
-          <p>기획부터 디자인, 개발, 출시까지 혼자 끝까지 만들어서 내놓습니다.</p>
+          <p data-en="I plan, design, build and release things on my own, all the way to the end.">기획부터 디자인, 개발, 출시까지 혼자 끝까지 만들어서 내놓습니다.</p>
           <p class="mono">PLAN. BUILD. SHIP.</p>
         </div>
 
@@ -69,7 +74,7 @@
         </a>
 
         <figure class="hero__img hero-fade" id="heroImg">
-          <img src="img/screen/hero.jpg" alt="ReelTime: 영화 한 편의 상영 시간만큼 휴대폰을 잠급니다">
+          <img src="img/screen/hero.jpg" alt="ReelTime: 영화 한 편의 상영 시간만큼 휴대폰을 잠급니다" data-en-src="img/screen/en/hero.jpg" data-en-alt="ReelTime: locks your phone for the runtime of one film">
         </figure>
       </div>
     </div>
@@ -81,9 +86,9 @@
     <section class="stack" id="stack">
       <div class="stack__sticky">
         <div class="stack__meta mono"><span>1/5</span><span>MAKE/1</span></div>
-        <p class="stack__statement">끝까지 만들어서<br>내놓는 사람</p>
+        <p class="stack__statement" data-en="I finish what I make<br>and put it out">끝까지 만들어서<br>내놓는 사람</p>
         <div class="stack__field" id="stackField" aria-hidden="true"></div>
-        <p class="stack__hint mono gray">이름표를 잡아 던져 보세요</p>
+        <p class="stack__hint mono gray" data-en="Grab a tag and throw it">이름표를 잡아 던져 보세요</p>
       </div>
     </section>
 
@@ -111,23 +116,23 @@
         <div class="about__meta mono"><span>3/5</span><span>MAKE/3</span></div>
         <div class="about__hello" data-reveal>
           <p class="mono gray">HELLO!</p>
-          <p class="about__name">박진수입니다</p>
+          <p class="about__name" data-en="I'm Park Jinsu">박진수입니다</p>
         </div>
         <div class="about__block" data-reveal>
           <h3 class="mono gray">WHO I AM</h3>
-          <p class="about__lead">대한민국에서, 만들고 싶은 걸<br>끝까지 만드는 사람입니다.</p>
+          <p class="about__lead" data-en="Based in Korea. I make what I want<br>and see it through.">대한민국에서, 만들고 싶은 걸<br>끝까지 만드는 사람입니다.</p>
         </div>
         <div class="about__block" data-reveal>
           <h3 class="mono gray">WHAT I DO</h3>
-          <p class="about__lead">떠오른 생각을<br>누를 수 있는 것으로 바꿉니다.</p>
+          <p class="about__lead" data-en="I turn an idea<br>into something you can tap.">떠오른 생각을<br>누를 수 있는 것으로 바꿉니다.</p>
         </div>
         <div class="about__block" data-reveal>
           <h3 class="mono gray">HOW I WORK</h3>
-          <p class="about__lead">늘 기획, 디자인, 코드를<br>혼자 오갑니다.</p>
+          <p class="about__lead" data-en="I move between planning, design<br>and code on my own.">늘 기획, 디자인, 코드를<br>혼자 오갑니다.</p>
         </div>
         <div class="about__block" data-reveal>
           <h3 class="mono gray">SOMETIMES</h3>
-          <p class="about__lead">진지할 때도,<br>장난칠 때도 있습니다.</p>
+          <p class="about__lead" data-en="Sometimes serious,<br>sometimes playful.">진지할 때도,<br>장난칠 때도 있습니다.</p>
         </div>
       </div>
     </section>
@@ -159,7 +164,7 @@
         <h2 class="mid-title anim-title" data-split>RECORD</h2>
         <div class="mono"><span>5/5</span>&nbsp;&nbsp;<span>MAKE/5</span></div>
       </div>
-      <p class="record__lead" data-reveal>결과는<br>있는 그대로 적습니다</p>
+      <p class="record__lead" data-reveal data-en="Results are written<br>as they are">결과는<br>있는 그대로 적습니다</p>
       <ul class="record__list" id="recordList"></ul>
     </div>
   </section>
@@ -206,6 +211,8 @@
 <script src="vendor/matter-0.19.0/matter.min.js"></script>
 <script src="vendor/lenis-1.1.14/lenis.min.js"></script>
 <script src="js/data.js"></script>
+<script src="js/data.en.js"></script>
+<script src="js/lang.js"></script>
 <script src="js/common.js"></script>
 <script src="js/main.js"></script>
 <script type="module" src="js/room.js"></script>

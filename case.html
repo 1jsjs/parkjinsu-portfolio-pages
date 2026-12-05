@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" class="from-nav">
+<html lang="ko" data-en-title="Park Jinsu · Work" class="from-nav">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,7 +18,12 @@
     <a class="roll" href="index.html#works" data-nav><span data-text="WORKS">WORKS</span></a>
     <a class="roll" href="index.html#activity" data-nav><span data-text="ACTIVITY">ACTIVITY</span></a>
   </nav>
-  <a class="header__contact roll" href="index.html#contact" data-nav><span data-text="CONTACT ME">CONTACT ME</span></a>
+  <div class="header__right">
+    <span class="lang" role="group" aria-label="언어" data-en-label="Language">
+      <button type="button" data-lang="ko">KR</button><i>/</i><button type="button" data-lang="en">EN</button>
+    </span>
+    <a class="header__contact roll" href="index.html#contact" data-nav><span data-text="CONTACT ME">CONTACT ME</span></a>
+  </div>
 </header>
 
 <main id="case"></main>
@@ -50,6 +55,8 @@
 <script src="vendor/gsap-3.12.5/ScrollTrigger.min.js"></script>
 <script src="vendor/lenis-1.1.14/lenis.min.js"></script>
 <script src="js/data.js"></script>
+<script src="js/data.en.js"></script>
+<script src="js/lang.js"></script>
 <script src="js/common.js"></script>
 <script src="js/case.js"></script>
 </body>

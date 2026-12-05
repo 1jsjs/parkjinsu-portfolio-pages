@@ -10,10 +10,10 @@
   const next = extra ? (list.find((x) => x.id === 'apps') || list[0]) : list[(at + 1) % list.length];
   const pad = (n) => String(n).padStart(2, '0');
 
-  document.title = `${c.name} · 박진수`;
+  document.title = `${c.name} · ${window.PF.t('박진수', 'Park Jinsu')}`;
 
   const cover = c.cover
-    ? `<img src="${c.cover}" alt="${esc(c.name)} 대표 화면">`
+    ? `<img src="${c.cover}" alt="${esc(c.name)} ${window.PF.t('대표 화면', 'cover')}">`
     : `<div class="work-frame__nums">${c.numbers.map(([n, l]) => `<div><b>${n}</b><span>${esc(l)}</span></div>`).join('')}</div>`;
 
   const gallery = c.images.length

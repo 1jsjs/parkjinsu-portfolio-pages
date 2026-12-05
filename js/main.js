@@ -10,7 +10,7 @@
   const frames = $('#worksFrames'), texts = $('#worksTexts');
   D.cases.forEach((c, i) => {
     const visual = c.cover
-      ? `<img src="${c.cover}" alt="${esc(c.name)} 화면">`
+      ? `<img src="${c.cover}" alt="${esc(c.name)} ${D.t('화면', 'screen')}">`
       : `<div class="work-frame__nums">${c.numbers.map(([n, l]) => `<div><b>${n}</b><span>${esc(l)}</span></div>`).join('')}</div>`;
     frames.insertAdjacentHTML('beforeend', `<div class="work-frame" data-i="${i}">${visual}</div>`);
     texts.insertAdjacentHTML('beforeend', `
@@ -78,7 +78,7 @@
     const items = a.items.map(([name, result, when, id]) => {
       const inner = `<b>${esc(name)}</b><span>${esc(result)}</span><span class="mono">${esc(when)}</span><i>${id ? '↗' : ''}</i>`;
       // 네 번째 값이 그림 경로면 인증서 같은 근거 그림이다. 페이지를 떠나지 않고 그 자리에서 띄운다
-      if (id && id.startsWith('img/')) return `<a class="act-item" href="${esc(id)}" data-proof aria-label="${esc(name)}, ${esc(result)}, 인증서 보기">${inner}</a>`;
+      if (id && id.startsWith('img/')) return `<a class="act-item" href="${esc(id)}" data-proof aria-label="${esc(name)}, ${esc(result)}, ${D.t('인증서 보기', 'view certificate')}">${inner}</a>`;
       return id ? `<a class="act-item" href="case.html?p=${id}" data-nav>${inner}</a>` : `<div class="act-item">${inner}</div>`;
     }).join('');
     cols.insertAdjacentHTML('beforeend', `
@@ -102,8 +102,8 @@
     box.className = 'proof';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-modal', 'true');
-    box.setAttribute('aria-label', '인증서');
-    box.innerHTML = `<button class="proof__close mono" type="button">CLOSE ×</button><img src="${a.getAttribute('href')}" alt="${esc(a.querySelector('b').textContent)} 인증서">`;
+    box.setAttribute('aria-label', D.t('인증서', 'Certificate'));
+    box.innerHTML = `<button class="proof__close mono" type="button">CLOSE ×</button><img src="${a.getAttribute('href')}" alt="${esc(a.querySelector('b').textContent)} ${D.t('인증서', 'certificate')}">`;
     const onKey = (ev) => { if (ev.key === 'Escape') close(); };
     // 로더용 잠금(body 높이를 100vh로 묶음)은 페이지 중간에서 쓰면 맨 위로 튀므로, 여기서는 스크롤 입력만 막는다
     const hold = (ev) => ev.preventDefault();
