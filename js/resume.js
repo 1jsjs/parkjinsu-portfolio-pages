@@ -18,7 +18,7 @@
     ['Pre-SKALA', '온라인 부트캠프 · 최종 과제 제출', '2026'],
     ['정보처리기사', '필기 합격', '2026']
   ], [
-    ['Jeonbuk National University', 'IT Information Engineering (School of Computer Science and AI) · On leave', ''],
+    ['Jeonbuk National University', 'Department of Information Technology (Computer Science & Artificial Intelligence) · On leave', ''],
     ['Pre-SKALA', 'Online bootcamp · Final project submitted', '2026'],
     ['Engineer Information Processing', 'Passed the written exam', '2026']
   ]);

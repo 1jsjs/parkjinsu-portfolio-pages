@@ -236,7 +236,7 @@ window.PF_EN = {
       items: [
         ['Pre-SKALA', 'Online bootcamp · Final project submitted', '2026.11', null],
         ['Engineer Information Processing', 'Passed the written exam', '2026', null],
-        ['Jeonbuk National University', 'IT Information Engineering (School of Computer Science and AI)', '', null]
+        ['Jeonbuk National University', 'Department of Information Technology (Computer Science & Artificial Intelligence)', '', null]
       ]
     }
   ],
