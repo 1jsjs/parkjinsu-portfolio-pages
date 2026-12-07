@@ -12,7 +12,7 @@ window.PF = {
       role: '기획 · 디자인 · 개발 · 출시',
       fact: 'App Store 출시',
       cover: 'img/screen/reeltime.jpg',
-      screen: 'img/screen/reeltime.jpg', screenPad: 0, phone: 'img/rt_home.jpg',
+      screen: 'img/screen/reeltime.jpg', screenPad: 0, phone: 'img/draw/rt_home.jpg',
       intro: '영화 한 편만큼 휴대폰을 잠급니다. 끝까지 버티면 그 시간이 포스터 한 장으로 남습니다.',
       process: [
         ['컨셉', '첫 화면은 흔한 AI풍이었습니다. 먹색과 크림색의 조용한 앱으로 다시 잡았습니다.'],
@@ -21,8 +21,8 @@ window.PF = {
       ],
       lesson: '디자인은 물어볼 사람이 있었다면 더 빨랐을 겁니다.',
       images: [
-        ['img/rt_home.jpg', '홈 화면', 'tall'],
-        ['img/rt_screening.jpg', '상영 중 화면', 'tall'],
+        ['img/draw/rt_home.jpg', '홈 화면', 'tall'],
+        ['img/draw/rt_screening.jpg', '상영 중 화면', 'tall'],
         ['img/rt_poster.jpg', '숫자 포스터 시안', 'wide']
       ],
       links: []
@@ -47,7 +47,7 @@ window.PF = {
       ],
       lesson: '코드보다 정리와 조율을 더 많이 맡았습니다. 무엇을 맡을지는 처음에 정해야 한다는 걸 배웠습니다.',
       images: [
-        ['img/vp_flow.png', '작업 단계와 추천 구간 화면', 'wide'],
+        ['img/draw/vp_flow.jpg', '작업 단계와 추천 구간 화면', 'wide'],
         ['img/vp_award.jpg', '2026학년도 1학기 SW캡스톤디자인 경진대회 우수상', 'wide']
       ],
       links: [['팀 저장소', 'https://github.com/Me1e/jbnu_capstone_vispresso']]
@@ -102,8 +102,8 @@ window.PF = {
       lesson: '빨리 만드는 것보다, 만든 것을 끝까지 내놓고 디벨롭하거나 유지보수하는 것이 더 어려웠습니다.',
       images: [
         ['img/screen/sobi.jpg', '소비 재판소', 'tall'],
-        ['img/su_web.png', 'SpeakUp', 'wide'],
-        ['img/sn_check.jpg', 'Sourcenote', 'wide']
+        ['img/draw/su_web.jpg', 'SpeakUp', 'wide'],
+        ['img/draw/sn_check.jpg', 'Sourcenote', 'wide']
       ],
       links: []
     },
@@ -154,7 +154,8 @@ window.PF = {
       ],
       lesson: '방향은 맞았지만 바꾼 시점이 늦었습니다. 바꿀지 말지는 첫날에 정합니다.',
       images: [
-        ['img/cj_day1.png', '판결문 화면', 'tall']
+        ['img/draw/cj_day1.jpg', '해커톤 첫날의 판결문 화면', 'tall'],
+        ['img/screen/sobi.jpg', '토스 미니앱의 판결 화면', 'tall']
       ],
       links: [['GitHub', 'https://github.com/1jsjs/sobi-tribunal']]
     },
@@ -167,8 +168,8 @@ window.PF = {
       period: '2026.05 – 06',
       role: '음성 분석 · 실시간 코칭 엔진',
       fact: 'JBNU AI·SW 경진대회 동상',
-      cover: 'img/su_web.png',
-      screen: 'img/su_web.png', screenBg: '#ffffff',
+      cover: 'img/draw/su_web.jpg',
+      screen: 'img/draw/su_web.jpg', screenBg: '#f2efe8',
       intro: '발표를 연습하는 동안 옆에서 듣습니다. 말이 빨라지면 그 자리에서 알려 줍니다.',
       process: [
         ['문제', '녹화를 다시 봐도 어디서 빨라졌는지 짚기 어려웠습니다.'],
@@ -177,8 +178,8 @@ window.PF = {
       ],
       lesson: '무엇을 알려 줄지보다 언제, 얼마나 알려 줄지가 더 어려웠습니다.',
       images: [
-        ['img/su_web.png', '연습 설정 화면', 'wide'],
-        ['img/su_trigger.png', '코칭 조건표', 'wide']
+        ['img/draw/su_web.jpg', '연습 설정 화면', 'wide'],
+        ['img/draw/su_trigger.jpg', '코칭 조건표', 'wide']
       ],
       links: [['GitHub', 'https://github.com/eecczz/speech-coach']]
     },
@@ -191,8 +192,8 @@ window.PF = {
       period: '2026.09 – 11',
       role: '전부 · 맥용 서명과 공증까지',
       fact: 'Meta Global AI Developer Hackathon 제출',
-      cover: 'img/sn_check.jpg',
-      screen: 'img/sn_check.jpg', screenPad: 0,
+      cover: 'img/draw/sn_check.jpg',
+      screen: 'img/draw/sn_check.jpg', screenPad: 0,
       intro: '강의를 요약하고, 문장마다 근거를 붙입니다. 근거가 없으면 없다고 말합니다.',
       process: [
         ['실패', '노트북 안에서만 요약하는 앱을 만들다 멈췄습니다. 16GB로는 긴 강의가 안 됐습니다.'],
@@ -202,8 +203,8 @@ window.PF = {
       ],
       lesson: '안 되는 방법을 버티기보다, 문제가 맞는지 다시 묻는 편이 빨랐습니다.',
       images: [
-        ['img/sn_check.jpg', '근거 없는 문장이 표시된 화면', 'wide'],
-        ['img/sn_release.jpg', '공개 배포 페이지', 'wide']
+        ['img/draw/sn_check.jpg', '근거 없는 문장이 표시된 화면', 'wide'],
+        ['img/draw/sn_release.jpg', '공개 배포 페이지', 'wide']
       ],
       links: [
         ['GitHub', 'https://github.com/1jsjs/sourcenote'],
@@ -238,31 +239,31 @@ window.PF = {
     {
       no: '00-1', name: 'PLAN',
       list: ['Research', 'Planning', '회의 정리'],
-      text: '만들기 전에 비슷한 것들을 먼저 조사하고 기획서로 정리합니다. 팀에서는 회의록과 할 일 정리를 맡았습니다.',
+      text: '만들기 전에 비슷한 서비스부터 조사하고 기획서로 정리합니다. 팀에서는 회의록과 할 일 정리를 맡았습니다.',
       case: 'vispresso', caseName: 'Vispresso'
     },
     {
       no: '00-2', name: 'DESIGN',
       list: ['Figma', 'UI/UX Design', 'Poster'],
-      text: '화면 시안부터 포스터까지 직접 그립니다. ReelTime은 앱 화면과 숫자 포스터를 모두 만들었습니다.',
+      text: '화면 시안부터 포스터까지 직접 만듭니다. ReelTime은 앱 화면과 숫자 포스터를 모두 그렸습니다.',
       case: 'reeltime', caseName: 'ReelTime'
     },
     {
       no: '00-3', name: 'APP',
       list: ['Swift', 'iOS · macOS', 'App Store'],
-      text: 'iOS 앱은 App Store에, 맥 앱은 Homebrew로 냈습니다. ReelTime의 화면 잠금은 FamilyControls로, 기록 동기화는 CloudKit으로 만들었습니다.',
+      text: 'iOS 앱 ReelTime은 App Store에, 맥 앱 Thumbstap은 Homebrew로 냈습니다. ReelTime의 화면 잠금은 FamilyControls로, 기록 저장은 SwiftData로 만들었습니다.',
       case: 'thumbstap', caseName: 'Thumbstap'
     },
     {
       no: '00-4', name: 'WEB',
       list: ['TypeScript', 'React', '토스 미니앱'],
-      text: '브라우저에서 바로 쓰는 서비스와 토스 미니앱을 만들어 내놓았습니다. 해커톤에서는 며칠 안에 쓸 수 있는 화면까지 만듭니다.',
+      text: '웹 서비스와 토스 미니앱을 만들어 내놓았습니다. 해커톤에서는 며칠 안에 실제로 눌러 볼 수 있는 화면까지 만듭니다.',
       case: 'apps', caseName: '아이디어를 앱으로'
     },
     {
       no: '00-5', name: 'AI AGENT',
       list: ['Python', 'LLM', '규칙 엔진'],
-      text: '판단은 규칙이 하고, AI는 글만 쓰게 나눕니다. 요약에는 문장마다 근거를 붙이고, 근거가 없으면 없다고 표시합니다.',
+      text: '판단은 규칙에 맡기고 AI는 글만 쓰게 나눕니다. 요약은 문장마다 근거를 붙이고, 근거가 없으면 없다고 표시합니다.',
       case: 'sobi', caseName: '소비 재판소'
     }
   ],

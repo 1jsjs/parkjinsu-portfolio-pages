@@ -113,7 +113,8 @@ window.PF_EN = {
         ['Deploy', 'We deployed that night and shipped one more fix before dawn.']
       ],
       lesson: 'The direction was right, but the switch came late. Whether to change course should be decided on day one.',
-      captions: ['Verdict screen']
+      captions: ['Verdict screen on hackathon day one', 'Verdict screen in the Toss mini app'],
+      images: [null, ['img/screen/en/sobi.jpg', 'Verdict screen in the Toss mini app', 'tall']]
     },
     speakup: {
       title: 'While you practice',
@@ -180,7 +181,7 @@ window.PF_EN = {
     {
       no: '00-3', name: 'APP',
       list: ['Swift', 'iOS · macOS', 'App Store'],
-      text: 'I released an iOS app on the App Store and a Mac app through Homebrew. In ReelTime, screen locking uses FamilyControls and record syncing uses CloudKit.',
+      text: 'I released ReelTime, an iOS app, on the App Store and Thumbstap, a Mac app, through Homebrew. In ReelTime, screen locking uses FamilyControls and records are stored with SwiftData.',
       case: 'thumbstap', caseName: 'Thumbstap'
     },
     {

@@ -362,5 +362,31 @@
   }
   stack();
 
+  // 문의 폼: 글을 문의 서버로 보내면 서버가 메일로 전달한다. 실패하면 메일 주소로 안내한다.
+  const form = $('#contactForm');
+  if (form) {
+    const T = D.t, status = $('#contactStatus'), btn = $('button', form);
+    const say = (text, bad) => { status.textContent = text; status.classList.toggle('is-bad', !!bad); };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = new FormData(form);
+      const body = { name: f.get('name').trim(), email: f.get('email').trim(), message: f.get('message').trim(), website: f.get('website') };
+      if (!body.name) return say(T('이름을 적어 주세요.', 'Please enter your name.'), true);
+      if (!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(body.email)) return say(T('회신 받을 메일 주소를 확인해 주세요.', 'Please check your email address.'), true);
+      if (body.message.length < 5) return say(T('내용을 조금 더 적어 주세요.', 'Please write a little more.'), true);
+      btn.disabled = true;
+      say(T('보내는 중입니다…', 'Sending…'));
+      try {
+        const r = await fetch('https://portfolio-contact.jinsu-build.workers.dev', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+        if (r.status === 429) { say(T('잠시 뒤에 다시 보내 주세요.', 'Please try again in a minute.'), true); return; }
+        if (!r.ok) throw new Error(r.status);
+        form.reset();
+        say(T('보냈습니다. 적어 주신 메일로 답장하겠습니다.', 'Sent. I will reply to the email you gave.'));
+      } catch (err) {
+        say(T('보내지 못했습니다. jinsu.build@gmail.com 으로 메일을 보내 주세요.', 'Could not send. Please email jinsu.build@gmail.com instead.'), true);
+      } finally { btn.disabled = false; }
+    });
+  }
+
   addEventListener('load', () => ScrollTrigger.refresh());
 })();

@@ -2,7 +2,7 @@
 <html lang="ko" data-en-title="Park Jinsu · Product Maker">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://portfolio-contact.jinsu-build.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>박진수 · Product Maker</title>
 <meta name="description" content="끝까지 만들어서 내놓는 사람, 박진수의 포트폴리오입니다. Portfolio of Park Jinsu, product maker.">
@@ -178,6 +178,20 @@
       <a class="contact__mail" href="mailto:jinsu.build@gmail.com" data-reveal>
         <span class="link-line">jinsu.build@gmail.com</span><i>↗</i>
       </a>
+
+      <!-- 문의 폼: js/main.js가 글을 문의 서버(Cloudflare Worker)로 보내고, 서버가 메일로 전달한다 -->
+      <form class="contact__form" id="contactForm" novalidate data-reveal>
+        <p class="contact__or mono gray" data-en="OR LEAVE A MESSAGE HERE">또는 여기에 남겨 주세요</p>
+        <label class="field"><span class="mono gray" data-en="NAME">이름</span><input name="name" type="text" maxlength="80" autocomplete="name" required></label>
+        <label class="field"><span class="mono gray" data-en="YOUR EMAIL">회신 받을 메일</span><input name="email" type="email" maxlength="120" autocomplete="email" required></label>
+        <label class="field field--wide"><span class="mono gray" data-en="MESSAGE">내용</span><textarea name="message" rows="4" maxlength="3000" required data-lenis-prevent></textarea></label>
+        <input class="contact__trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="contact__send">
+          <p class="contact__note gray" data-en="Your name and email are used only to reply.">적어 주신 이름과 메일은 답장에만 씁니다.</p>
+          <button type="submit" class="mono"><span data-en="SEND">보내기</span> <i>↗</i></button>
+        </div>
+        <p class="contact__status" id="contactStatus" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 
