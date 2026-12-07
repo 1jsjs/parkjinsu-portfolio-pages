@@ -73,6 +73,7 @@ html.from-nav .transition { transform: translateY(0); }
 
 /* 머리 */
 .header { position: fixed; top: 0; left: 0; width: 100%; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 26rem 30rem; mix-blend-mode: difference; color: #f2efe8; }
+.header.is-bar { mix-blend-mode: normal; background: var(--hbg, #f2efe8); color: var(--hfg, #14130f); padding-top: 16rem; padding-bottom: 16rem; transition: background-color .7s var(--ease), color .7s var(--ease); }
 .header a { font-family: var(--display); font-weight: 700; font-size: 22rem; letter-spacing: .01em; text-transform: uppercase; line-height: 1.1; }
 .header__nav { display: flex; gap: 46rem; }
 

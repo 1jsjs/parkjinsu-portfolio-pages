@@ -105,5 +105,37 @@ window.PFX = (() => {
     tick(); setInterval(tick, 20000);
   }
 
+  // 메뉴 띠: 맨 위에서는 지금처럼 글자만 겹쳐 보이고(blend), 내려가면 아래 화면의 바탕색으로 띠를 깔아
+  // 큰 제목 글자와 메뉴 글자가 겹쳐 읽히지 않는 일을 막는다.
+  (function headerBar() {
+    const h = $('.header');
+    if (!h) return;
+    const parse = (c) => { const m = c.match(/[\d.]+/g); return m ? m.map(Number) : null; };
+    let queued = false;
+    const paint = () => {
+      queued = false;
+      if (window.scrollY < 8) { h.classList.remove('is-bar'); return; }
+      const y = h.getBoundingClientRect().bottom + 2;
+      let bg = null;
+      for (const el of document.elementsFromPoint(window.innerWidth / 2, y)) {
+        if (h.contains(el)) continue;
+        // body 바탕은 is-dark로 바뀌는 동안 색이 서서히 변하므로, 중간색 대신 도착할 색을 쓴다.
+        if (el === document.body) { bg = document.body.classList.contains('is-dark') ? [20, 19, 15] : [242, 239, 232]; break; }
+        const c = parse(getComputedStyle(el).backgroundColor);
+        if (c && (c.length < 4 || c[3] > 0.5)) { bg = c; break; }
+      }
+      if (!bg) bg = [242, 239, 232];
+      const dark = (0.299 * bg[0] + 0.587 * bg[1] + 0.114 * bg[2]) < 128;
+      h.style.setProperty('--hbg', `rgb(${bg[0]}, ${bg[1]}, ${bg[2]})`);
+      h.style.setProperty('--hfg', dark ? '#f2efe8' : '#14130f');
+      h.classList.add('is-bar');
+    };
+    const ask = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
+    window.addEventListener('scroll', ask, { passive: true });
+    window.addEventListener('resize', ask);
+    new MutationObserver(ask).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    ask();
+  })();
+
   return { $, $$, esc, reduce, split, smooth, lock, anchors, navLinks, go, arrive, reveals, clock, get lenis() { return lenis; } };
 })();
